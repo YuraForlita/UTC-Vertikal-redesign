@@ -1,18 +1,35 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="uk">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>UTC VERTIKAL — офіційний дистриб’ютор побутової техніки в Україні</title>
   <meta name="description" content="UTC VERTIKAL — офіційний дистриб’ютор побутової техніки, електроніки та гаджетів світових брендів в Україні. Понад 20 років досвіду, 300+ оптових клієнтів.">
+  <link rel="canonical" href="https://utc-vertikal.com/">
+  <link rel="alternate" hreflang="uk" href="https://utc-vertikal.com/">
+  <link rel="alternate" hreflang="en" href="https://utc-vertikal.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://utc-vertikal.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="UTC VERTIKAL">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:title" content="UTC VERTIKAL — офіційний дистриб’ютор побутової техніки в Україні">
+  <meta property="og:description" content="UTC VERTIKAL — офіційний дистриб’ютор побутової техніки, електроніки та гаджетів світових брендів в Україні. Понад 20 років досвіду, 300+ оптових клієнтів.">
+  <meta property="og:url" content="https://utc-vertikal.com/">
+  <meta property="og:image" content="https://utc-vertikal.com/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0D0E10">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap">
   <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "UTC VERTIKAL", "legalName": "ТОВ «УТК Вертикаль»", "url": "https://utc-vertikal.com/", "logo": "https://utc-vertikal.com/favicon.svg", "foundingDate": "2004", "email": "office@utc-vertikal.com", "telephone": "+380673405096", "description": "UTC VERTIKAL — офіційний дистриб’ютор побутової техніки, електроніки та гаджетів світових брендів в Україні. Понад 20 років досвіду, 300+ оптових клієнтів.", "address": {"@type": "PostalAddress", "streetAddress": "вул. Вербицького, 16", "addressLocality": "Новояворівськ", "addressRegion": "Львівська обл.", "postalCode": "81054", "addressCountry": "UA"}}</script>
 </head>
 <body>
-
 <header class="header">
   <nav class="container nav">
     <a href="#top" class="logo" aria-label="UTC VERTIKAL">
@@ -23,153 +40,249 @@
       <span></span><span></span>
     </button>
     <div class="nav__menu" id="menu">
-      <a href="#about" data-i18n="nav.about">Про нас</a>
-      <a href="#categories" data-i18n="nav.categories">Напрямки</a>
-      <a href="#brands" data-i18n="nav.brands">Бренди</a>
-      <a href="#partners" data-i18n="nav.partners">Партнерам</a>
-      <a href="#contacts" data-i18n="nav.contacts">Контакти</a>
-      <span class="nav__langs">
-        <button type="button" data-lang="ua" class="is-active">UA</button>
-        <button type="button" data-lang="en">EN</button>
-      </span>
-      <a href="#contacts" class="btn btn--outline" data-i18n="cta.partner">Стати партнером</a>
+      <a href="#about">Про нас</a>
+      <a href="#categories">Напрямки</a>
+      <a href="#brands">Бренди</a>
+      <a href="#partners">Партнерам</a>
+      <a href="#contacts">Контакти</a>
+      <span class="nav__langs"><a href="./" hreflang="uk" class="is-active" aria-current="true">UA</a><a href="en/" hreflang="en">EN</a></span>
+      <!-- B2B: коли кабінет запрацює, замінити span на <a class="nav__b2b" href="https://…"> і прибрати позначку «скоро» -->
+      <span class="nav__b2b is-soon" title="B2B-кабінет запрацює незабаром">B2B <small>скоро</small></span>
+      <a href="#contacts" class="btn btn--outline">Стати партнером</a>
     </div>
   </nav>
 </header>
 
 <main>
-  <!-- HERO -->
   <section id="top" class="hero lines">
     <div class="container hero__inner">
       <div class="hero__text">
-        <p class="eyebrow" data-i18n="hero.eyebrow">Офіційний дистриб’ютор · з 2004 року</p>
-        <h1 class="hero__title" data-i18n="hero.title">Світові бренди техніки — в Україні</h1>
-        <p class="hero__lead" data-i18n="hero.lead">UTC VERTIKAL — офіційний дистриб’ютор побутової техніки, електроніки та гаджетів від відомих світових брендів. Понад 20 років будуємо довгострокові партнерства на довірі та професіоналізмі.</p>
+        <p class="eyebrow">Офіційний дистриб’ютор · з 2004 року</p>
+        <h1 class="hero__title">Світові бренди техніки — в Україні</h1>
+        <p class="hero__lead">UTC VERTIKAL — офіційний дистриб’ютор побутової техніки, електроніки та гаджетів від відомих світових брендів. Понад 20 років будуємо довгострокові партнерства на довірі та професіоналізмі.</p>
         <div class="hero__actions">
-          <a href="#partners" class="btn btn--solid" data-i18n="cta.partner">Стати партнером</a>
-          <a href="#brands" class="btn btn--ghost" data-i18n="hero.brands">Наші бренди →</a>
+          <a href="#partners" class="btn btn--solid">Стати партнером</a>
+          <a href="#brands" class="btn btn--ghost">Наші бренди →</a>
         </div>
       </div>
       <dl class="stats">
-        <div><dt>21+</dt><dd data-i18n="stats.years">років на ринку</dd></div>
-        <div><dt>300+</dt><dd data-i18n="stats.clients">оптових клієнтів</dd></div>
-        <div><dt>21</dt><dd data-i18n="stats.brands">світовий бренд</dd></div>
-        <div><dt>3</dt><dd data-i18n="stats.continents">континенти імпорту</dd></div>
+        <div><dt>21+</dt><dd>років на ринку</dd></div>
+        <div><dt>300+</dt><dd>оптових клієнтів</dd></div>
+        <div><dt>21</dt><dd>світовий бренд</dd></div>
+        <div><dt>3</dt><dd>континенти імпорту</dd></div>
       </dl>
     </div>
   </section>
 
-  <!-- BRAND STRIP -->
   <section class="strip" aria-label="Бренди">
     <div class="container strip__inner">
       <span>KENWOOD</span><span>KitchenAid</span><span>PHILIPS</span><span>Saeco</span><span>Tefal</span><span>Whirlpool</span><span>ZANUSSI</span><span>Dyson</span>
     </div>
   </section>
 
-  <!-- ABOUT -->
   <section id="about" class="section container about">
     <div class="about__intro">
-      <p class="eyebrow" data-i18n="about.eyebrow">Про компанію</p>
-      <h2 class="h2" data-i18n="about.title">Вертикаль росту — понад двадцять років</h2>
-      <p class="muted" data-i18n="about.text">Ми шукаємо нові затребувані товари, відкриті до партнерства з новими брендами та будуємо команду фахівців, для яких важливий стабільний розвиток — і наш, і партнерів.</p>
+      <p class="eyebrow">Про компанію</p>
+      <h2 class="h2">Вертикаль росту — понад двадцять років</h2>
+      <p class="muted">Ми шукаємо нові затребувані товари, відкриті до партнерства з новими брендами та будуємо команду фахівців, для яких важливий стабільний розвиток — і наш, і партнерів.</p>
     </div>
     <ol class="timeline">
-      <li><span class="timeline__year">2004</span><div><h3 data-i18n="tl.1.title">Початок</h3><p data-i18n="tl.1.text">Імпорт побутової техніки та інших товарів з Європи.</p></div></li>
-      <li><span class="timeline__year">2018</span><div><h3 data-i18n="tl.2.title">ТОВ «УТК Вертикаль»</h3><p data-i18n="tl.2.text">Компанія зареєстрована як ТОВ та розширила імпорт на Азію, Америку й інші регіони.</p></div></li>
-      <li><span class="timeline__year" data-i18n="tl.3.year">Сьогодні</span><div><h3 data-i18n="tl.3.title">Офіційний дистриб’ютор</h3><p data-i18n="tl.3.text">Понад 20 брендів у портфелі, 300+ оптових партнерів і постійний пошук нових затребуваних товарів.</p></div></li>
+      <li><span class="timeline__year">2004</span><div><h3>Початок</h3><p>Імпорт побутової техніки та інших товарів з Європи.</p></div></li>
+      <li><span class="timeline__year">2018</span><div><h3>ТОВ «УТК Вертикаль»</h3><p>Компанія зареєстрована як ТОВ та розширила імпорт на Азію, Америку й інші регіони.</p></div></li>
+      <li><span class="timeline__year">Сьогодні</span><div><h3>Офіційний дистриб’ютор</h3><p>Понад 20 брендів у портфелі, 300+ оптових партнерів і постійний пошук нових затребуваних товарів.</p></div></li>
     </ol>
   </section>
 
-  <!-- CATEGORIES -->
   <section id="categories" class="section-band">
     <div class="section container">
       <div class="section__head">
         <div>
-          <p class="eyebrow" data-i18n="cat.eyebrow">Напрямки</p>
-          <h2 class="h2" data-i18n="cat.title">Що ми постачаємо</h2>
+          <p class="eyebrow">Напрямки</p>
+          <h2 class="h2">Що ми постачаємо</h2>
         </div>
-        <p class="muted section__note" data-i18n="cat.note">Від кухні до гаджетів — повний асортимент техніки для роздрібу, проєктів та шоурумів.</p>
+        <p class="muted section__note">Від кухні до гаджетів — повний асортимент техніки для роздрібу, проєктів та шоурумів.</p>
       </div>
       <div class="cats">
-        <article class="cat"><span class="cat__n">01</span><div><h3 data-i18n="cat.1.t">Кухонна техніка</h3><p data-i18n="cat.1.d">Кухонні машини, кавомашини, блендери, мультиварки.</p></div></article>
-        <article class="cat"><span class="cat__n">02</span><div><h3 data-i18n="cat.2.t">Побутова техніка</h3><p data-i18n="cat.2.d">Пральні машини, холодильники, пилососи, клімат.</p></div></article>
-        <article class="cat"><span class="cat__n">03</span><div><h3 data-i18n="cat.3.t">ТВ та мультимедіа</h3><p data-i18n="cat.3.d">Телевізори, аудіосистеми, AR-окуляри.</p></div></article>
-        <article class="cat"><span class="cat__n">04</span><div><h3 data-i18n="cat.4.t">Смарт-годинники та гаджети</h3><p data-i18n="cat.4.d">3D-друк, зарядні станції, супутниковий інтернет.</p></div></article>
-        <article class="cat"><span class="cat__n">05</span><div><h3 data-i18n="cat.5.t">Краса та здоров’я</h3><p data-i18n="cat.5.d">Фени, бритви, епілятори, очищувачі повітря.</p></div></article>
+        <article class="cat"><span class="cat__n">01</span><div><h3>Кухонна техніка</h3><p>Кухонні машини, кавомашини, блендери, мультиварки.</p></div></article>
+        <article class="cat"><span class="cat__n">02</span><div><h3>Побутова техніка</h3><p>Пральні машини, холодильники, пилососи, клімат.</p></div></article>
+        <article class="cat"><span class="cat__n">03</span><div><h3>ТВ та мультимедіа</h3><p>Телевізори, аудіосистеми, AR-окуляри.</p></div></article>
+        <article class="cat"><span class="cat__n">04</span><div><h3>Смарт-годинники та гаджети</h3><p>3D-друк, зарядні станції, супутниковий інтернет.</p></div></article>
+        <article class="cat"><span class="cat__n">05</span><div><h3>Краса та здоров’я</h3><p>Фени, бритви, епілятори, очищувачі повітря.</p></div></article>
       </div>
     </div>
   </section>
 
-  <!-- BRANDS -->
   <section id="brands" class="brands">
     <div class="section container">
       <div class="section__head">
         <div>
-          <p class="eyebrow eyebrow--dark" data-i18n="brands.eyebrow">Портфель брендів</p>
-          <h2 class="h2" data-i18n="brands.title">21 бренд світового рівня</h2>
+          <p class="eyebrow eyebrow--dark">Портфель брендів</p>
+          <h2 class="h2">21 бренд світового рівня</h2>
         </div>
-        <p class="section__note" data-i18n="brands.note">Офіційна дистрибуція в Україні. Відкриті до співпраці з новими виробниками.</p>
+        <p class="section__note">Офіційна дистрибуція в Україні. Відкриті до співпраці з новими виробниками.</p>
       </div>
-      <div class="brand-grid" id="brand-grid"><!-- заповнюється з assets/js/data.js --></div>
+      <div class="brand-grid">
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/kenwood.webp" alt="Kenwood" width="360" height="55" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">Kenwood</h3><span class="brand__country">Велика Британія</span></div>
+          <p class="brand__desc">Кухонні машини, блендери, кавомашини.</p>
+        </article>
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/kitchenaid.webp" alt="KitchenAid" width="360" height="41" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">KitchenAid</h3><span class="brand__country">США</span></div>
+          <p class="brand__desc">Понад 100 років історії, планетарні міксери преміум-класу.</p>
+        </article>
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/philips.webp" alt="Philips" width="360" height="70" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">Philips</h3><span class="brand__country">Нідерланди</span></div>
+          <p class="brand__desc">Побутова техніка та електроніка.</p>
+        </article>
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/saeco.webp" alt="Saeco" width="360" height="104" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">Saeco</h3><span class="brand__country">Італія</span></div>
+          <p class="brand__desc">Автоматичні кавомашини та еспресо.</p>
+        </article>
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/tefal.webp" alt="Tefal" width="360" height="81" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">Tefal</h3><span class="brand__country">Франція</span></div>
+          <p class="brand__desc">Посуд з антипригарним покриттям і побутова техніка.</p>
+        </article>
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/whirlpool.webp" alt="Whirlpool" width="360" height="121" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">Whirlpool</h3><span class="brand__country">США</span></div>
+          <p class="brand__desc">Один з найбільших виробників побутової техніки у світі.</p>
+        </article>
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/zanussi.webp" alt="Zanussi" width="360" height="127" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">Zanussi</h3><span class="brand__country">Італія</span></div>
+          <p class="brand__desc">Понад 100 років — кухонна та побутова техніка.</p>
+        </article>
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/delonghi.webp" alt="De’Longhi" width="360" height="113" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">De’Longhi</h3><span class="brand__country">Італія</span></div>
+          <p class="brand__desc">З 1902 року. Кавомашини, кухня, клімат.</p>
+        </article>
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/dyson.webp" alt="Dyson" width="360" height="135" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">Dyson</h3><span class="brand__country">Велика Британія</span></div>
+          <p class="brand__desc">Бездротові пилососи, фени, очищувачі повітря.</p>
+        </article>
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/braun.webp" alt="Braun" width="331" height="140" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">Braun</h3><span class="brand__country">Німеччина</span></div>
+          <p class="brand__desc">Бритви, епілятори, кухонна техніка.</p>
+        </article>
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/samsung.webp" alt="Samsung" width="360" height="66" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">Samsung</h3><span class="brand__country">Пд. Корея</span></div>
+          <p class="brand__desc">Телевізори, холодильники, пральні машини.</p>
+        </article>
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/lg.webp" alt="LG" width="315" height="140" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">LG</h3><span class="brand__country">Пд. Корея</span></div>
+          <p class="brand__desc">Лідер OLED-телевізорів і побутової техніки.</p>
+        </article>
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/gorenje.webp" alt="Gorenje" width="360" height="98" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">Gorenje</h3><span class="brand__country">Словенія</span></div>
+          <p class="brand__desc">Понад 70 років — холодильники, плити, духовки.</p>
+        </article>
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/sage.webp" alt="Sage" width="318" height="140" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">Sage</h3><span class="brand__country">Австралія</span></div>
+          <p class="brand__desc">Еспресо-машини, кавомолки, блендери, печі.</p>
+        </article>
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/kernau.webp" alt="Kernau" width="360" height="65" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">Kernau</h3><span class="brand__country">Польща</span></div>
+          <p class="brand__desc">Практична техніка з сучасним дизайном.</p>
+        </article>
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/gotie.webp" alt="Gotie" width="360" height="83" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">Gotie</h3><span class="brand__country">Європа</span></div>
+          <p class="brand__desc">Сучасні рішення для кухні та дому.</p>
+        </article>
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/redmond.webp" alt="Redmond" width="360" height="46" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">Redmond</h3><span class="brand__country">Міжнародний</span></div>
+          <p class="brand__desc">Мультиварки та «розумна» техніка.</p>
+        </article>
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/xreal.webp" alt="XREAL" width="360" height="80" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">XREAL</h3><span class="brand__country">AR</span></div>
+          <p class="brand__desc">Окуляри доповненої реальності — великий віртуальний екран.</p>
+        </article>
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/ecoflow.webp" alt="EcoFlow" width="360" height="43" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">EcoFlow</h3><span class="brand__country">Енергетика</span></div>
+          <p class="brand__desc">Зарядні станції, сонячні панелі, резервне живлення.</p>
+        </article>
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/bambulab.webp" alt="Bambu Lab" width="360" height="105" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">Bambu Lab</h3><span class="brand__country">3D-друк</span></div>
+          <p class="brand__desc">3D-принтери від колишніх інженерів DJI.</p>
+        </article>
+        <article class="brand">
+          <div class="brand__logo"><img src="assets/img/brands/starlink.webp" alt="Starlink" width="284" height="140" loading="lazy" decoding="async"></div>
+          <div class="brand__head"><h3 class="brand__name">Starlink</h3><span class="brand__country">SpaceX</span></div>
+          <p class="brand__desc">Супутниковий інтернет для дому та бізнесу.</p>
+        </article>
+      </div>
     </div>
   </section>
 
-  <!-- PARTNERS -->
   <section id="partners" class="section container">
-    <p class="eyebrow" data-i18n="clients.eyebrow">З ким працюємо</p>
-    <h2 class="h2 clients__title" data-i18n="clients.title">300+ оптових клієнтів по всій Україні</h2>
+    <p class="eyebrow">З ким працюємо</p>
+    <h2 class="h2 clients__title">300+ оптових клієнтів по всій Україні</h2>
     <div class="clients">
-      <article class="client"><h3 data-i18n="cl.1.t">Онлайн та офлайн магазини</h3><p data-i18n="cl.1.d">Регулярні поставки, широкий асортимент і офіційна гарантія.</p></article>
-      <article class="client"><h3 data-i18n="cl.2.t">Девелопери та будівельні компанії</h3><p data-i18n="cl.2.d">Комплектація об’єктів технікою під проєкт.</p></article>
-      <article class="client"><h3 data-i18n="cl.3.t">Кухонні салони</h3><p data-i18n="cl.3.d">Вбудована та кухонна техніка провідних брендів.</p></article>
-      <article class="client"><h3 data-i18n="cl.4.t">Архітектори та дизайнери</h3><p data-i18n="cl.4.d">Підбір техніки під інтер’єрні рішення клієнта.</p></article>
+      <article class="client"><h3>Онлайн та офлайн магазини</h3><p>Регулярні поставки, широкий асортимент і офіційна гарантія.</p></article>
+      <article class="client"><h3>Девелопери та будівельні компанії</h3><p>Комплектація об’єктів технікою під проєкт.</p></article>
+      <article class="client"><h3>Кухонні салони</h3><p>Вбудована та кухонна техніка провідних брендів.</p></article>
+      <article class="client"><h3>Архітектори та дизайнери</h3><p>Підбір техніки під інтер’єрні рішення клієнта.</p></article>
     </div>
   </section>
 
-  <!-- CTA -->
   <section class="cta lines">
     <div class="container cta__inner">
       <div class="cta__text">
-        <h2 class="h2 h2--xl" data-i18n="cta.title">Шукаєте надійного дистриб’ютора?</h2>
-        <p class="hero__lead" data-i18n="cta.text">Довіра, професіоналізм і командна робота — основа кожного нашого партнерства. Розкажіть про ваш бізнес, і ми запропонуємо умови співпраці.</p>
+        <h2 class="h2 h2--xl">Шукаєте надійного дистриб’ютора?</h2>
+        <p class="hero__lead">Довіра, професіоналізм і командна робота — основа кожного нашого партнерства. Розкажіть про ваш бізнес, і ми запропонуємо умови співпраці.</p>
       </div>
       <div class="cta__actions">
-        <a href="#contacts" class="btn btn--solid btn--lg" data-i18n="cta.partner">Стати партнером</a>
-        <a href="#contacts" class="btn btn--ghost btn--lg" data-i18n="cta.brand">Запропонувати бренд</a>
+        <a href="#contacts" class="btn btn--solid btn--lg">Стати партнером</a>
+        <a href="#contacts" class="btn btn--ghost btn--lg">Запропонувати бренд</a>
       </div>
     </div>
   </section>
 
-  <!-- CONTACTS -->
   <section id="contacts" class="section container contacts">
     <div class="contacts__info">
       <div>
-        <p class="eyebrow" data-i18n="contacts.eyebrow">Контакти</p>
-        <h2 class="h2" data-i18n="contacts.title">Зв’яжіться з нами</h2>
+        <p class="eyebrow">Контакти</p>
+        <h2 class="h2">Зв’яжіться з нами</h2>
       </div>
-      <div class="contact-row"><span data-i18n="contacts.phone">Телефон</span><a href="tel:+380673405096">+38 (067) 340-50-96</a></div>
+      <div class="contact-row"><span>Телефон</span><a href="tel:+380673405096">+38&nbsp;(067)&nbsp;340&#8209;50&#8209;96</a></div>
       <div class="contact-row"><span>Email</span><a href="mailto:office@utc-vertikal.com">office@utc-vertikal.com</a></div>
-      <div class="contact-row"><span data-i18n="contacts.address">Адреса</span><p data-i18n="contacts.addr">вул. Вербицького, 16<br>м. Новояворівськ, Львівська обл., 81054</p></div>
+      <div class="contact-row"><span>Адреса</span><p>вул. Вербицького, 16<br>м. Новояворівськ, Львівська обл., 81054</p></div>
     </div>
-    <form class="form" id="contact-form">
-      <h3 data-i18n="form.title">Заявка на співпрацю</h3>
-      <label><span data-i18n="form.name">Ім’я та компанія</span><input type="text" name="name" required></label>
-      <label><span data-i18n="form.contact">Email або телефон</span><input type="text" name="contact" required></label>
-      <label><span data-i18n="form.message">Повідомлення</span><textarea name="message" rows="4"></textarea></label>
-      <button type="submit" class="btn btn--solid" data-i18n="form.submit">Надіслати заявку</button>
-      <p class="form__note" data-i18n="form.note">Форма відкриє ваш поштовий клієнт із готовим листом на office@utc-vertikal.com.</p>
+    <form class="form" id="contact-form" data-to="office@utc-vertikal.com">
+      <h3>Заявка на співпрацю</h3>
+      <label><span>Ім’я та компанія</span><input type="text" name="name" autocomplete="name" maxlength="120" required></label>
+      <label><span>Email або телефон</span><input type="text" name="contact" autocomplete="email" maxlength="120" required></label>
+      <label><span>Повідомлення</span><textarea name="message" rows="4" maxlength="2000"></textarea></label>
+      <button type="submit" class="btn btn--solid">Надіслати заявку</button>
+      <p class="form__note">Форма відкриє ваш поштовий клієнт із готовим листом на office@utc-vertikal.com. Надсилаючи заявку, ви погоджуєтеся з <a href="privacy.html">політикою конфіденційності</a>.</p>
     </form>
   </section>
 </main>
 
 <footer class="footer">
   <div class="container footer__inner">
-    <span data-i18n="footer.copy">© 2004–2026 ТОВ «УТК Вертикаль». Офіційний дистриб’ютор побутової техніки в Україні.</span>
-    <span class="nav__langs"><button type="button" data-lang="ua" class="is-active">UA</button><button type="button" data-lang="en">EN</button></span>
+    <span>© 2004–2026 ТОВ «УТК Вертикаль». Офіційний дистриб’ютор побутової техніки в Україні.</span>
+    <a href="privacy.html">Політика конфіденційності</a>
   </div>
 </footer>
 
-<script src="assets/js/data.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>
