@@ -21,6 +21,25 @@
     });
   }
 
+  /* Anchor links: smooth scroll without "#section" in the address bar */
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cleanUrl = function () {
+    if (window.location.hash) history.replaceState(null, '', window.location.pathname + window.location.search);
+  };
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('a[href*="#"]');
+    if (!link || link.origin !== window.location.origin || link.pathname !== window.location.pathname) return;
+    var target = document.getElementById(decodeURIComponent(link.hash.slice(1)));
+    if (!target) return;
+    e.preventDefault();
+    target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+    cleanUrl();
+  });
+  /* Arrived from another page with a hash (e.g. privacy → home#contacts): browser has scrolled, now tidy the URL */
+  if (window.location.hash && document.getElementById(decodeURIComponent(window.location.hash.slice(1)))) {
+    window.addEventListener('load', cleanUrl);
+  }
+
   /* Contact form → mailto (поки немає обробника на сервері) */
   var form = document.getElementById('contact-form');
   if (form) {
